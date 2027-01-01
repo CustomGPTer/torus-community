@@ -24,7 +24,7 @@ The security and privacy apps are open source under GPL-3.0, so anyone can check
 - [QVR Pro](https://github.com/CustomGPTer/qvrpro): private quick video recorder with encrypted recordings
 - [KeeBoard Pro](https://github.com/CustomGPTer/keeboard-pro): offline keyboard with a private clipboard and burn timers
 
-More are on the way.
+Over 40 apps are open source so far. [See them all](https://github.com/search?q=user%3ACustomGPTer+topic%3Agpl-3&type=repositories).
 
 ---
 
